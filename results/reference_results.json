@@ -1,0 +1,14 @@
+{
+  "study_period": "2013-2026 out-of-sample",
+  "forecasts": 3381,
+  "relative_log_RMSE_improvement_vs_VIX": 0.149,
+  "relative_QLIKE_improvement_vs_VIX": 0.033,
+  "HAC_squared_log_error_p_value": "<0.001",
+  "coverage": 0.89,
+  "nominal_coverage": 0.9,
+  "controller_annualized_volatility": 0.083,
+  "controller_excess_return_Sharpe": 0.84,
+  "controller_max_drawdown": 0.116,
+  "transaction_cost_bps": 1.0,
+  "note": "Archived reference metrics from the research run; exact reruns can vary with data vintage and development-period model choices."
+}
